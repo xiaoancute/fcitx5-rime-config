@@ -1,0 +1,29 @@
+# Models are downloaded and verified, not stored in Git.
+*.gram
+*.dlm
+*.download
+*.part
+
+# Rime runtime state and learned input history.
+build/
+sync/
+*.userdb/
+*.userdb.*
+*.db
+*.ldb
+*.log
+installation.yaml
+user.yaml
+custom_phrase.txt
+
+# Backups, temporary files and credentials.
+*.bak*
+*.orig*
+*.backup*
+*.tmp
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.DS_Store

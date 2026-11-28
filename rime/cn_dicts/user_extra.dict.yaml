@@ -1,0 +1,12 @@
+# 本地补充词条（自动更新不会覆盖本文件）
+# 用途：把整句里老出错的组合提升为独立词条，使其在整句路径中优先胜出
+---
+name: user_extra
+version: "1"
+sort: by_weight
+use_preset_vocabulary: false
+...
+放里面	fang li mian	90000
+放里面去	fang li mian qu	90000
+放到里面	fang dao li mian	70000
+放到里面去	fang dao li mian qu	70000

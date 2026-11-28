@@ -1,0 +1,11 @@
+[Unit]
+Description=每天自动更新 Rime 白霜词库
+
+[Timer]
+OnCalendar=*-*-* 04:00:00
+RandomizedDelaySec=30min
+Persistent=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

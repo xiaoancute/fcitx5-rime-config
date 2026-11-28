@@ -1,0 +1,90 @@
+{
+  "captured_at": "2026-11-28",
+  "upstream": {
+    "repository": "https://github.com/gaboolic/rime-frost.git",
+    "commit": "d9554df3ce010105096e4c1b09c919077f9a9e4f",
+    "branch": "master"
+  },
+  "active_schema": "rime_frost_double_pinyin_flypy",
+  "runtime": {
+    "desktop": "KDE",
+    "session": "Wayland",
+    "fcitx5": "5.1.23-1",
+    "fcitx5_rime": "5.1.16-1",
+    "librime": "1.17.0"
+  },
+  "files": {
+    "rime/rime_frost.custom.yaml": {
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
+      "bytes": 297
+    },
+    "rime/rime_frost_double_pinyin.custom.yaml": {
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
+      "bytes": 297
+    },
+    "rime/rime_frost_double_pinyin_abc.custom.yaml": {
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
+      "bytes": 297
+    },
+    "rime/rime_frost_double_pinyin_flypy.custom.yaml": {
+      "sha256": "fe1868eec002241d4bcc926e52748ccfb3c27e1b0b9682aff27042c9552804f9",
+      "bytes": 870
+    },
+    "rime/rime_frost_double_pinyin_mspy.custom.yaml": {
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
+      "bytes": 297
+    },
+    "rime/rime_frost_double_pinyin_sogou.custom.yaml": {
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
+      "bytes": 297
+    },
+    "rime/rime_frost_double_pinyin_ziguang.custom.yaml": {
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
+      "bytes": 297
+    },
+    "rime/rime_frost.dict.yaml": {
+      "sha256": "429de8517f160ba018c9aaeeff3bfc65423aa51516b7eefe9130f0fe8cdfec3e",
+      "bytes": 3226
+    },
+    "rime/cn_dicts/cs_ai.dict.yaml": {
+      "sha256": "22f5668271ecf66dd16c2e2bfb7da4b019e6f81234cbd35dc7fb5b5c9ee6585d",
+      "bytes": 62402
+    },
+    "rime/cn_dicts/user_extra.dict.yaml": {
+      "sha256": "29610e3562b41dba57f984f90411b359eb41bc7a54226595190ca3fec6a729e1",
+      "bytes": 387
+    },
+    "rime/lua/wenyun.lua": {
+      "sha256": "d372d5d17ee0c8d0d57d842784638096c89b4592e8391303a27df61f9f70d61b",
+      "bytes": 17193
+    },
+    "rime/lua/wenyun/json.lua": {
+      "sha256": "0eaccda57fabc0330736de25f45cf589821a42b5e0fe02e4e3125f7dc0bf2b7e",
+      "bytes": 9638
+    },
+    "fcitx5/profile": {
+      "sha256": "cb273af1b1b36518b29151e0f20c8f2aa0300af4965fc560fbe1beb485523999",
+      "bytes": 244
+    },
+    "optional/environment.d/fcitx5.conf": {
+      "sha256": "6ae71b0b0f7ed0f7230061e96c9edc80e0bf8120437f4ad116e98c3be0456524",
+      "bytes": 457
+    },
+    "systemd/user/rime-frost-update.service": {
+      "sha256": "aa25d798345114ec08f0ca9aed58a92d7f2fc105f7dc6945de20192b607b869f",
+      "bytes": 205
+    },
+    "systemd/user/rime-frost-update.timer": {
+      "sha256": "22a9504edcc2b23afa0cc5f7e0e4ae198313ddbaa36e19c75125d0c5d4356af2",
+      "bytes": 183
+    },
+    "bin/rime-frost-update.sh": {
+      "sha256": "d248fb2ce7e6509308ee8290ab4bbcaf265adfb63522c9738124d1734cd351ea",
+      "bytes": 1465
+    },
+    "licenses/rime-frost-GPL-3.0.txt": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    }
+  }
+}

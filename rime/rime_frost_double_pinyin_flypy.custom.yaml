@@ -1,0 +1,21 @@
+patch:
+  grammar/language: wanxiang-lts-zh-hans
+  grammar/non_collocation_penalty: -6
+  grammar/collocation_max_length: 5
+  grammar/collocation_min_length: 2
+  grammar/collocation_penalty: -14
+  translator/contextual_suggestions: true
+  translator/max_homophones: 4
+  translator/max_homographs: 2
+  engine/processors/@next: lua_processor@*wenyun*processor
+  engine/translators/@next: lua_translator@*wenyun*translator
+  engine/filters/@next: lua_filter@*wenyun*filter
+  # 云候选：仅手动触发（Ctrl+Alt+/），避免同步网络请求阻塞输入
+  wenyun/auto: false
+  wenyun/auto_min_len: 4
+  wenyun/auto_max_cands: 5
+  wenyun/auto_interval: 2
+  wenyun/candidate_count: 3
+  wenyun/timeout: 0.4
+  wenyun/label: ""   # 留空＝不显示“搜狗云/☁”标记
+  translator/max_sentences: 1   # 只保留最佳整句候选，不再生成第 2、3 名生造句

@@ -1,0 +1,10 @@
+[Unit]
+Description=Rime 白霜词库自动更新
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/rime-frost-update.sh
+Nice=10
+IOSchedulingClass=idle
