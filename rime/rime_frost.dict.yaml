@@ -6,8 +6,10 @@ name: rime_frost
 version: "2023-11-13"
 import_tables:
   - cn_dicts/8105     # 字表
-  - cn_dicts/41448  # 大字表（按需启用）
-  - cn_dicts/GB18030-2022  # GB18030-2022（按需启用）
+  # 生僻字表默认关闭：会带出大量没有字形的扩展区汉字（候选框显示为方框），且把单音节候选拉到几千个
+  # 需要生僻字时再取消下面两行注释并重新部署（建议同时装覆盖扩展 B 的字体）
+  # - cn_dicts/41448  # 大字表（按需启用）
+  # - cn_dicts/GB18030-2022  # GB18030-2022（按需启用）
   - cn_dicts/base     # 基础词库
   - cn_dicts/ext      # 扩展词库
   - cn_dicts/cs_ai    # CS/AI 术语（rime-qwen-freq v0.4.0）

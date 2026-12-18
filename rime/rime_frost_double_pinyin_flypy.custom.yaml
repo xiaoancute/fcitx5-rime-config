@@ -1,9 +1,16 @@
 patch:
+  # 左 Shift 单击不再切换中英文，避免误触后按键直接变成英文上屏（Ctrl+Space 仍可切换）
+  ascii_composer/good_old_caps_lock: true
+  ascii_composer/switch_key/Caps_Lock: clear
+  ascii_composer/switch_key/Shift_L: noop
+  ascii_composer/switch_key/Shift_R: noop
+  ascii_composer/switch_key/Control_L: noop
+  ascii_composer/switch_key/Control_R: noop
   grammar/language: wanxiang-lts-zh-hans
   grammar/non_collocation_penalty: -6
   grammar/collocation_max_length: 5
   grammar/collocation_min_length: 2
-  grammar/collocation_penalty: -14
+  grammar/collocation_penalty: -16
   translator/contextual_suggestions: true
   translator/max_homophones: 4
   translator/max_homographs: 2
@@ -19,3 +26,15 @@ patch:
   wenyun/timeout: 0.4
   wenyun/label: ""   # 留空＝不显示“搜狗云/☁”标记
   translator/max_sentences: 1   # 只保留最佳整句候选，不再生成第 2、3 名生造句
+  # 英文候选只保留完整匹配，避免输入 aa 时带出 Aaron/Aave/Aaliyah 等补全词
+  melt_eng/enable_completion: false
+  cn_en/enable_completion: false
+  # 万象 user_predict：根据你刚上屏的词调整候选顺序（越用越懂你）
+  engine/processors/@before 1: lua_processor@*wanxiang.user_predict*P
+  engine/translators/@before 0: lua_translator@*wanxiang.user_predict*T
+  engine/filters/@before 7: lua_filter@*wanxiang.user_predict*F
+  user_predict/db_name: predict
+  user_predict/context_timeout: 5000
+  user_predict/max_context_length: 8
+  user_predict/max_candidates: 5
+  user_predict/max_predictions: 3

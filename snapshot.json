@@ -1,90 +1,114 @@
 {
-  "captured_at": "2026-11-28",
+  "captured_at": "2026-12-18T22:35:06+08:00",
   "upstream": {
     "repository": "https://github.com/gaboolic/rime-frost.git",
-    "commit": "d9554df3ce010105096e4c1b09c919077f9a9e4f",
+    "commit": "28f189bfb922fc8d9d6a1ab7d43a6f97d1311fab",
     "branch": "master"
   },
   "active_schema": "rime_frost_double_pinyin_flypy",
   "runtime": {
     "desktop": "KDE",
     "session": "Wayland",
-    "fcitx5": "5.1.23-1",
-    "fcitx5_rime": "5.1.16-1",
-    "librime": "1.17.0"
+    "fcitx5": "5.1.25-2",
+    "fcitx5_rime": "5.1.17-1",
+    "librime": "1.18.0+dfsg2-1"
   },
   "files": {
     "rime/rime_frost.custom.yaml": {
-      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
-      "bytes": 297
+      "bytes": 297,
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad"
     },
     "rime/rime_frost_double_pinyin.custom.yaml": {
-      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
-      "bytes": 297
+      "bytes": 297,
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad"
     },
     "rime/rime_frost_double_pinyin_abc.custom.yaml": {
-      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
-      "bytes": 297
+      "bytes": 297,
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad"
     },
     "rime/rime_frost_double_pinyin_flypy.custom.yaml": {
-      "sha256": "fe1868eec002241d4bcc926e52748ccfb3c27e1b0b9682aff27042c9552804f9",
-      "bytes": 870
+      "bytes": 1884,
+      "sha256": "98f6e91cd80ab4aed3b0a6bb3d89d3d08738d3f198fb79e020edf15980c795ce"
     },
     "rime/rime_frost_double_pinyin_mspy.custom.yaml": {
-      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
-      "bytes": 297
+      "bytes": 297,
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad"
     },
     "rime/rime_frost_double_pinyin_sogou.custom.yaml": {
-      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
-      "bytes": 297
+      "bytes": 297,
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad"
     },
     "rime/rime_frost_double_pinyin_ziguang.custom.yaml": {
-      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad",
-      "bytes": 297
+      "bytes": 297,
+      "sha256": "5fe61ca9616fa9ed049cdcc8e221c9030cfa6b8e874eb71197e3ed72470addad"
     },
     "rime/rime_frost.dict.yaml": {
-      "sha256": "429de8517f160ba018c9aaeeff3bfc65423aa51516b7eefe9130f0fe8cdfec3e",
-      "bytes": 3226
+      "bytes": 3486,
+      "sha256": "dceafaa67e92f93e1f92a97e8b2d5234bb75fbf3f63f07c916888e34c4e00ebe"
     },
     "rime/cn_dicts/cs_ai.dict.yaml": {
-      "sha256": "22f5668271ecf66dd16c2e2bfb7da4b019e6f81234cbd35dc7fb5b5c9ee6585d",
-      "bytes": 62402
+      "bytes": 62402,
+      "sha256": "22f5668271ecf66dd16c2e2bfb7da4b019e6f81234cbd35dc7fb5b5c9ee6585d"
     },
     "rime/cn_dicts/user_extra.dict.yaml": {
-      "sha256": "29610e3562b41dba57f984f90411b359eb41bc7a54226595190ca3fec6a729e1",
-      "bytes": 387
+      "bytes": 387,
+      "sha256": "29610e3562b41dba57f984f90411b359eb41bc7a54226595190ca3fec6a729e1"
     },
     "rime/lua/wenyun.lua": {
-      "sha256": "d372d5d17ee0c8d0d57d842784638096c89b4592e8391303a27df61f9f70d61b",
-      "bytes": 17193
+      "bytes": 17193,
+      "sha256": "d372d5d17ee0c8d0d57d842784638096c89b4592e8391303a27df61f9f70d61b"
     },
     "rime/lua/wenyun/json.lua": {
-      "sha256": "0eaccda57fabc0330736de25f45cf589821a42b5e0fe02e4e3125f7dc0bf2b7e",
-      "bytes": 9638
+      "bytes": 9638,
+      "sha256": "0eaccda57fabc0330736de25f45cf589821a42b5e0fe02e4e3125f7dc0bf2b7e"
     },
     "fcitx5/profile": {
-      "sha256": "cb273af1b1b36518b29151e0f20c8f2aa0300af4965fc560fbe1beb485523999",
-      "bytes": 244
+      "bytes": 244,
+      "sha256": "cb273af1b1b36518b29151e0f20c8f2aa0300af4965fc560fbe1beb485523999"
     },
     "optional/environment.d/fcitx5.conf": {
-      "sha256": "6ae71b0b0f7ed0f7230061e96c9edc80e0bf8120437f4ad116e98c3be0456524",
-      "bytes": 457
+      "bytes": 378,
+      "sha256": "41ccf086cb184732e70f6e10793a91f5077f2d15be2f0d69649e885ecdb8e6f8"
     },
     "systemd/user/rime-frost-update.service": {
-      "sha256": "aa25d798345114ec08f0ca9aed58a92d7f2fc105f7dc6945de20192b607b869f",
-      "bytes": 205
+      "bytes": 205,
+      "sha256": "aa25d798345114ec08f0ca9aed58a92d7f2fc105f7dc6945de20192b607b869f"
     },
     "systemd/user/rime-frost-update.timer": {
-      "sha256": "22a9504edcc2b23afa0cc5f7e0e4ae198313ddbaa36e19c75125d0c5d4356af2",
-      "bytes": 183
+      "bytes": 183,
+      "sha256": "22a9504edcc2b23afa0cc5f7e0e4ae198313ddbaa36e19c75125d0c5d4356af2"
     },
     "bin/rime-frost-update.sh": {
-      "sha256": "d248fb2ce7e6509308ee8290ab4bbcaf265adfb63522c9738124d1734cd351ea",
-      "bytes": 1465
+      "bytes": 1465,
+      "sha256": "d248fb2ce7e6509308ee8290ab4bbcaf265adfb63522c9738124d1734cd351ea"
     },
     "licenses/rime-frost-GPL-3.0.txt": {
-      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
-      "bytes": 35149
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "rime/rime_frost_double_pinyin_flypy.schema.yaml": {
+      "bytes": 16021,
+      "sha256": "9863d6646322f4edbdf541cfaff2199b9307cb0187291b4aa19d7da509e62e88"
+    },
+    "rime/lua/wanxiang/README.txt": {
+      "bytes": 349,
+      "sha256": "fce2e27fee7bde835902331153ceedaa30450c7491462ee9916189226a3931fe"
+    },
+    "rime/lua/wanxiang/wanxiang.lua": {
+      "bytes": 16746,
+      "sha256": "fd8df23459dbcfab59f75722aaa08aa55f0026a3ddd239f00285dd92af63a95f"
+    },
+    "rime/lua/wanxiang/userdb.lua": {
+      "bytes": 2916,
+      "sha256": "5595cf0ef9f728fd7aad5ff229192790824ed17aff5fcdc765037a8aa7c4ce1e"
+    },
+    "rime/lua/wanxiang/user_predict.lua": {
+      "bytes": 30794,
+      "sha256": "5f696f121d8ed695d58b44fd96dfc5c7198e465382d98d200d50c9cba2abbbb2"
+    },
+    "fcitx5/config": {
+      "bytes": 402,
+      "sha256": "3bac82fefc442dc48890828d348b00ec3efee850eb055109651ba818c679ab06"
     }
   }
 }

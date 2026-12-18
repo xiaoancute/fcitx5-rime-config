@@ -1,0 +1,11 @@
+# fcitx5 日常配置
+# 日常：Ctrl+Space 切换（保你习惯）
+# 玩游戏时 netease-mc / netease-mc-hud 会临时改成 Ctrl+Shift+Space，
+# 退出游戏自动改回来（见 ~/.local/bin/_netease-ime-guard.sh）
+
+[Hotkey/TriggerKeys]
+0=Control+space
+
+[Behavior]
+# 所有窗口共享同一套中/英输入状态，避免切窗口后某个窗口还在英文/未激活状态
+ShareInputState=All
